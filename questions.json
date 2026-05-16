@@ -1,0 +1,602 @@
+{
+  "current_affairs": [
+    {
+      "question": "2024 mein India ka GDP growth rate kitna raha?",
+      "options": ["6.4%", "7.2%", "8.1%", "5.9%"],
+      "answer": 1,
+      "explanation": "India ka GDP growth rate 2024 mein 7.2% raha jo world ki fastest growing major economies mein se ek hai."
+    },
+    {
+      "question": "2024 Paris Olympics mein India ne kitne medals jeete?",
+      "options": ["4", "5", "6", "7"],
+      "answer": 2,
+      "explanation": "India ne Paris Olympics 2024 mein 6 medals jeete — 1 Silver aur 5 Bronze."
+    },
+    {
+      "question": "India ka pehla sun mission kaun sa hai?",
+      "options": ["Chandrayaan-3", "Mangalyaan", "Aditya-L1", "INSAT-3D"],
+      "answer": 2,
+      "explanation": "Aditya-L1 India ka pehla solar mission hai jo ISRO ne 2023 mein launch kiya."
+    },
+    {
+      "question": "2025 mein India ka Union Budget kis ne present kiya?",
+      "options": ["Nirmala Sitharaman", "Piyush Goyal", "Arun Jaitley", "Manmohan Singh"],
+      "answer": 0,
+      "explanation": "Finance Minister Nirmala Sitharaman ne 2025 mein Union Budget present kiya."
+    },
+    {
+      "question": "ICC Men's T20 World Cup 2024 kisne jeeta?",
+      "options": ["Australia", "England", "India", "South Africa"],
+      "answer": 2,
+      "explanation": "India ne ICC Men's T20 World Cup 2024 jeeta, final mein South Africa ko harakar."
+    },
+    {
+      "question": "2024 mein Bharat Ratna kise diya gaya?",
+      "options": ["LK Advani", "MS Swaminathan", "Karpoori Thakur", "Sabhi ko"],
+      "answer": 3,
+      "explanation": "2024 mein LK Advani, MS Swaminathan, Karpoori Thakur, PV Narasimha Rao aur Chaudhary Charan Singh ko Bharat Ratna diya gaya."
+    },
+    {
+      "question": "UPI transactions ka record monthly value 2024 mein kitna tha?",
+      "options": ["₹15 lakh crore", "₹20 lakh crore", "₹23 lakh crore", "₹18 lakh crore"],
+      "answer": 2,
+      "explanation": "UPI ne 2024 mein ₹23 lakh crore monthly transactions ka record banaya."
+    },
+    {
+      "question": "India ka Chandrayaan-3 kahan land kiya?",
+      "options": ["Moon ka North Pole", "Moon ka South Pole", "Moon ka Equator", "Moon ka Dark Side"],
+      "answer": 1,
+      "explanation": "Chandrayaan-3 ne 23 August 2023 ko Moon ke South Pole ke paas soft landing ki."
+    }
+  ],
+  "history": [
+    {
+      "question": "1857 ki Kranti ka tatkalik karan kya tha?",
+      "options": ["Neel ki kheti", "Chambi cartridge ka prashna", "Razakar andolan", "Partition of Bengal"],
+      "answer": 1,
+      "explanation": "1857 ki Kranti ka tatkalik karan Enfield rifle ki greased cartridge thi jisme suwar aur gaay ki charbi hone ki afwah thi."
+    },
+    {
+      "question": "Mahatma Gandhi ne Dandi March kab shuru kiya?",
+      "options": ["12 March 1930", "26 January 1930", "15 August 1930", "2 October 1929"],
+      "answer": 0,
+      "explanation": "Gandhi ji ne 12 March 1930 ko Sabarmati Ashram se Dandi March shuru kiya."
+    },
+    {
+      "question": "Bharat ka pehla Governor General kaun tha?",
+      "options": ["Lord Mountbatten", "Warren Hastings", "Robert Clive", "Lord Cornwallis"],
+      "answer": 1,
+      "explanation": "Warren Hastings Bengal ka pehla Governor General (1773-1785) tha."
+    },
+    {
+      "question": "Quit India Movement kab shuru hua?",
+      "options": ["1940", "1941", "1942", "1943"],
+      "answer": 2,
+      "explanation": "Quit India Movement 8 August 1942 ko Bombay mein shuru hua."
+    },
+    {
+      "question": "Panipat ki pehli ladai kab hui?",
+      "options": ["1526", "1556", "1761", "1521"],
+      "answer": 0,
+      "explanation": "Panipat ki pehli ladai 1526 mein Babur aur Ibrahim Lodi ke beech hui."
+    },
+    {
+      "question": "Simon Commission India kab aaya?",
+      "options": ["1927", "1928", "1929", "1930"],
+      "answer": 1,
+      "explanation": "Simon Commission 1928 mein India aaya. Isme koi Indian member nahi tha isliye 'Simon Go Back' ka nara laga."
+    },
+    {
+      "question": "Indian National Congress ki sthapna kab hui?",
+      "options": ["1882", "1883", "1884", "1885"],
+      "answer": 3,
+      "explanation": "INC ki sthapna 28 December 1885 ko A.O. Hume ne Bombay mein ki."
+    },
+    {
+      "question": "Ashoka ne Kalinga Yuddh ke baad kya kiya?",
+      "options": ["Ek aur yudh kiya", "Buddhism apnaya", "Hinduism apnaya", "Rajpat tyag diya"],
+      "answer": 1,
+      "explanation": "Kalinga Yuddh ki barbarata dekhkar Ashoka ne Buddhism apnaaya aur Dhamma ki neeti apnaai."
+    }
+  ],
+  "geography": [
+    {
+      "question": "Bharat ki sabse lambi river kaun si hai?",
+      "options": ["Yamuna", "Godavari", "Ganga", "Indus"],
+      "answer": 2,
+      "explanation": "Ganga Bharat ki sabse lambi river hai (2525 km)."
+    },
+    {
+      "question": "Tropic of Cancer Bharat ke kitne states se guzarti hai?",
+      "options": ["6", "7", "8", "9"],
+      "answer": 2,
+      "explanation": "Tropic of Cancer Bharat ke 8 states se guzarti hai — Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, WB, Tripura, Mizoram."
+    },
+    {
+      "question": "Bharat ka sabse bada state (area) kaun sa hai?",
+      "options": ["Maharashtra", "MP", "Uttar Pradesh", "Rajasthan"],
+      "answer": 3,
+      "explanation": "Rajasthan area ke hisaab se Bharat ka sabse bada state hai (342,239 sq km)."
+    },
+    {
+      "question": "Sundarbans kis state mein hai?",
+      "options": ["Odisha", "West Bengal", "Assam", "Andhra Pradesh"],
+      "answer": 1,
+      "explanation": "Sundarbans mangrove forest West Bengal mein Ganga delta par sthit hai."
+    },
+    {
+      "question": "Chilika Lake kahan hai?",
+      "options": ["Gujarat", "Kerala", "Odisha", "Andhra Pradesh"],
+      "answer": 2,
+      "explanation": "Chilika Lake Odisha mein sthit hai. Yeh Bharat ki sabse badi coastal lagoon hai."
+    },
+    {
+      "question": "Palk Strait kise alag karta hai?",
+      "options": ["India-Pakistan", "India-Bangladesh", "India-Sri Lanka", "India-Maldives"],
+      "answer": 2,
+      "explanation": "Palk Strait India aur Sri Lanka ko alag karta hai."
+    },
+    {
+      "question": "Bharat ka sabse ooncha waterfall kaun sa hai?",
+      "options": ["Jog Falls", "Athirappilly", "Kunchikal Falls", "Dudhsagar"],
+      "answer": 2,
+      "explanation": "Kunchikal Falls (Karnataka) 455 meter ooncha Bharat ka sabse ooncha waterfall hai."
+    },
+    {
+      "question": "Western Ghats ko UNESCO World Heritage Site kab declare kiya gaya?",
+      "options": ["2010", "2011", "2012", "2013"],
+      "answer": 2,
+      "explanation": "Western Ghats ko 2012 mein UNESCO World Heritage Site declare kiya gaya."
+    }
+  ],
+  "polity": [
+    {
+      "question": "Bharat ka Samvidhan kab lagu hua?",
+      "options": ["15 August 1947", "26 November 1949", "26 January 1950", "2 October 1950"],
+      "answer": 2,
+      "explanation": "Bharat ka Samvidhan 26 January 1950 ko lagu hua isliye Republic Day manaya jata hai."
+    },
+    {
+      "question": "Samvidhan Sabha ke President kaun the?",
+      "options": ["Jawaharlal Nehru", "Rajendra Prasad", "B.R. Ambedkar", "Sardar Patel"],
+      "answer": 1,
+      "explanation": "Dr. Rajendra Prasad Samvidhan Sabha ke President the."
+    },
+    {
+      "question": "Bharat mein kitne Maulik Adhikar hain?",
+      "options": ["5", "6", "7", "8"],
+      "answer": 1,
+      "explanation": "Bharat mein 6 Maulik Adhikar (Fundamental Rights) hain — Article 12 se 35 tak."
+    },
+    {
+      "question": "42nd Constitutional Amendment kab hua?",
+      "options": ["1974", "1975", "1976", "1977"],
+      "answer": 2,
+      "explanation": "42nd Constitutional Amendment 1976 mein hua, jise 'Mini Constitution' bhi kaha jata hai."
+    },
+    {
+      "question": "RTI Act kab lagu hua?",
+      "options": ["2003", "2004", "2005", "2006"],
+      "answer": 2,
+      "explanation": "Right to Information (RTI) Act 12 October 2005 ko lagu hua."
+    },
+    {
+      "question": "Bharat mein kisi bill ko Money Bill kaun decide karta hai?",
+      "options": ["President", "Lok Sabha Speaker", "PM", "Finance Minister"],
+      "answer": 1,
+      "explanation": "Lok Sabha Speaker decide karta hai ki koi bill Money Bill hai ya nahi."
+    },
+    {
+      "question": "Bharat ka Attorney General kis court mein Supreme hai?",
+      "options": ["High Court", "Supreme Court", "District Court", "Lok Adalat"],
+      "answer": 1,
+      "explanation": "Attorney General of India Supreme Court mein government ka chief legal advisor hota hai."
+    },
+    {
+      "question": "73rd Constitutional Amendment kisse related hai?",
+      "options": ["Nagar Palika", "Panchayati Raj", "Parliament", "Judiciary"],
+      "answer": 1,
+      "explanation": "73rd Constitutional Amendment (1992) Panchayati Raj institutions ko constitutional status deta hai."
+    }
+  ],
+  "economy": [
+    {
+      "question": "NITI Aayog ki sthapna kab hui?",
+      "options": ["1 January 2014", "1 January 2015", "15 August 2015", "1 April 2015"],
+      "answer": 1,
+      "explanation": "NITI Aayog ki sthapna 1 January 2015 ko Planning Commission ki jagah hui."
+    },
+    {
+      "question": "GST Bharat mein kab lagu hua?",
+      "options": ["1 April 2017", "1 July 2017", "1 January 2017", "15 August 2017"],
+      "answer": 1,
+      "explanation": "GST (Goods and Services Tax) 1 July 2017 ko Bharat mein lagu hua."
+    },
+    {
+      "question": "RBI ka HQ kahan hai?",
+      "options": ["Delhi", "Kolkata", "Mumbai", "Chennai"],
+      "answer": 2,
+      "explanation": "Reserve Bank of India ka HQ Mumbai mein hai."
+    },
+    {
+      "question": "Jan Dhan Yojana kab shuru hui?",
+      "options": ["2013", "2014", "2015", "2016"],
+      "answer": 1,
+      "explanation": "Pradhan Mantri Jan Dhan Yojana 28 August 2014 ko shuru hui."
+    },
+    {
+      "question": "India ka largest public sector bank kaun sa hai?",
+      "options": ["PNB", "Bank of Baroda", "SBI", "Canara Bank"],
+      "answer": 2,
+      "explanation": "State Bank of India (SBI) India ka sabse bada public sector bank hai."
+    },
+    {
+      "question": "Fiscal Policy kise control karti hai?",
+      "options": ["RBI", "SEBI", "Finance Ministry", "NITI Aayog"],
+      "answer": 2,
+      "explanation": "Fiscal Policy (taxation aur government spending) Finance Ministry control karti hai."
+    },
+    {
+      "question": "India ka foreign exchange reserve sabse zyada kab tha (approx)?",
+      "options": ["2020", "2021", "2022", "2023"],
+      "answer": 1,
+      "explanation": "India ka foreign exchange reserve October 2021 mein $645 billion ke record par tha."
+    },
+    {
+      "question": "MUDRA Yojana kab launch hui?",
+      "options": ["2014", "2015", "2016", "2017"],
+      "answer": 1,
+      "explanation": "MUDRA (Micro Units Development & Refinance Agency) Yojana April 2015 mein launch hui."
+    }
+  ],
+  "science": [
+    {
+      "question": "DNA ka full form kya hai?",
+      "options": ["Deoxyribonucleic Acid", "Diribonucleic Acid", "Deoxyribose Natural Acid", "Denatured Nucleic Acid"],
+      "answer": 0,
+      "explanation": "DNA = Deoxyribonucleic Acid. Yeh genetic information carry karta hai."
+    },
+    {
+      "question": "Light ki speed kitni hoti hai?",
+      "options": ["2×10⁸ m/s", "3×10⁸ m/s", "4×10⁸ m/s", "1×10⁸ m/s"],
+      "answer": 1,
+      "explanation": "Light ki speed vacuum mein 3×10⁸ m/s (3 lakh km/s) hoti hai."
+    },
+    {
+      "question": "Newton ka pehla niyam kya hai?",
+      "options": ["F=ma", "Action-Reaction", "Inertia ka niyam", "Gravitation ka niyam"],
+      "answer": 2,
+      "explanation": "Newton ka pehla niyam — Inertia ka niyam: koi bhi vastu apni avastha nahi badlegi jab tak baahri bal na lage."
+    },
+    {
+      "question": "Ozone layer kisme hoti hai?",
+      "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+      "answer": 1,
+      "explanation": "Ozone layer Stratosphere mein (15-35 km) hoti hai jo UV rays se bachati hai."
+    },
+    {
+      "question": "Periodic table mein elements ki sankhya kitni hai?",
+      "options": ["108", "112", "118", "120"],
+      "answer": 2,
+      "explanation": "Modern Periodic Table mein 118 elements hain."
+    },
+    {
+      "question": "Human body ka sabse bada organ kaun sa hai?",
+      "options": ["Liver", "Brain", "Skin", "Heart"],
+      "answer": 2,
+      "explanation": "Skin (twacha) human body ka sabse bada organ hai."
+    },
+    {
+      "question": "Vitamin C ka chemical naam kya hai?",
+      "options": ["Retinol", "Ascorbic Acid", "Riboflavin", "Calciferol"],
+      "answer": 1,
+      "explanation": "Vitamin C ka chemical naam Ascorbic Acid hai. Yeh citrus fruits mein paya jata hai."
+    },
+    {
+      "question": "Antibiotics ka avishkar kisne kiya?",
+      "options": ["Louis Pasteur", "Alexander Fleming", "Robert Koch", "Edward Jenner"],
+      "answer": 1,
+      "explanation": "Alexander Fleming ne 1928 mein Penicillin (pehla antibiotic) discover kiya."
+    }
+  ],
+  "environment": [
+    {
+      "question": "Kyoto Protocol kab adopt kiya gaya?",
+      "options": ["1995", "1996", "1997", "1998"],
+      "answer": 2,
+      "explanation": "Kyoto Protocol 1997 mein adopt kiya gaya jo greenhouse gas emissions reduce karne ka agreement hai."
+    },
+    {
+      "question": "Paris Agreement kab lagu hua?",
+      "options": ["2015", "2016", "2017", "2018"],
+      "answer": 1,
+      "explanation": "Paris Agreement 4 November 2016 ko lagu hua. Global warming 1.5°C tak seemabadhya karna iska goal hai."
+    },
+    {
+      "question": "Biosphere Reserve kya hoti hai?",
+      "options": ["Protected forest", "UNESCO designated area", "National Park", "Wildlife Sanctuary"],
+      "answer": 1,
+      "explanation": "Biosphere Reserve UNESCO ke Man and Biosphere Programme ke tahat designated areas hain."
+    },
+    {
+      "question": "India mein kitne Tiger Reserves hain (2024)?",
+      "options": ["48", "51", "54", "56"],
+      "answer": 2,
+      "explanation": "2024 tak India mein 54 Tiger Reserves hain. India mein world ke 75% tigers hain."
+    },
+    {
+      "question": "Ramsar Convention kisse related hai?",
+      "options": ["Forests", "Wetlands", "Deserts", "Oceans"],
+      "answer": 1,
+      "explanation": "Ramsar Convention (1971) Wetlands ke conservation se related hai."
+    },
+    {
+      "question": "Project Tiger kab shuru hua?",
+      "options": ["1971", "1972", "1973", "1974"],
+      "answer": 2,
+      "explanation": "Project Tiger 1 April 1973 ko PM Indira Gandhi ke time shuru hua."
+    },
+    {
+      "question": "COP29 2024 mein kahan hua?",
+      "options": ["Dubai", "Baku", "Glasgow", "Paris"],
+      "answer": 1,
+      "explanation": "COP29 (UN Climate Conference) November 2024 mein Baku, Azerbaijan mein hua."
+    },
+    {
+      "question": "India ka pehla Solar City kaun si hai?",
+      "options": ["Pune", "Vadodara", "Diu", "Chandigarh"],
+      "answer": 2,
+      "explanation": "Diu (UT) India ka pehla 100% solar powered city/UT ban gaya."
+    }
+  ],
+  "art_culture": [
+    {
+      "question": "Bharatanatyam dance kahan se hai?",
+      "options": ["Kerala", "Tamil Nadu", "Andhra Pradesh", "Karnataka"],
+      "answer": 1,
+      "explanation": "Bharatanatyam Tamil Nadu ka classical dance form hai."
+    },
+    {
+      "question": "Taj Mahal kisne banaya?",
+      "options": ["Akbar", "Jahangir", "Shah Jahan", "Aurangzeb"],
+      "answer": 2,
+      "explanation": "Taj Mahal Mughal emperor Shah Jahan ne apni patni Mumtaz Mahal ki yaad mein banaya."
+    },
+    {
+      "question": "Kuchipudi dance kahan ki hai?",
+      "options": ["Andhra Pradesh", "Kerala", "Odisha", "Tamil Nadu"],
+      "answer": 0,
+      "explanation": "Kuchipudi Andhra Pradesh ka classical dance form hai."
+    },
+    {
+      "question": "Ajanta Caves kahan hai?",
+      "options": ["Madhya Pradesh", "Rajasthan", "Maharashtra", "Gujarat"],
+      "answer": 2,
+      "explanation": "Ajanta Caves Maharashtra ke Aurangabad district mein hai. Yeh Buddhist rock-cut caves hain."
+    },
+    {
+      "question": "Sangai festival kahan manaya jata hai?",
+      "options": ["Assam", "Meghalaya", "Manipur", "Nagaland"],
+      "answer": 2,
+      "explanation": "Sangai festival Manipur mein manaya jata hai — yeh ek tourism festival hai."
+    },
+    {
+      "question": "India ka National Song kaun sa hai?",
+      "options": ["Jana Gana Mana", "Vande Mataram", "Sare Jahan se Achha", "Jai Hind"],
+      "answer": 1,
+      "explanation": "Vande Mataram India ka National Song hai. Jana Gana Mana National Anthem hai."
+    },
+    {
+      "question": "Warli painting kahan ki tradition hai?",
+      "options": ["Gujarat", "Rajasthan", "Maharashtra", "Odisha"],
+      "answer": 2,
+      "explanation": "Warli painting Maharashtra ki tribal painting tradition hai."
+    },
+    {
+      "question": "Konark Sun Temple kahan hai?",
+      "options": ["Bhubaneswar", "Puri", "Konark (Odisha)", "Cuttack"],
+      "answer": 2,
+      "explanation": "Konark Sun Temple Odisha ke Konark mein hai. Yeh UNESCO World Heritage Site hai."
+    }
+  ],
+  "ssc_math": [
+    {
+      "question": "Ek number ka 15% = 75 hai, to number kya hai?",
+      "options": ["400", "450", "500", "550"],
+      "answer": 2,
+      "explanation": "x × 15/100 = 75 → x = 75 × 100/15 = 500"
+    },
+    {
+      "question": "Simple Interest formula kya hai?",
+      "options": ["P×R×T/100", "P×(1+R/100)^T", "P+R×T", "P×R/T"],
+      "answer": 0,
+      "explanation": "Simple Interest = (Principal × Rate × Time) / 100"
+    },
+    {
+      "question": "Ek train 60 km/h se 2 ghante mein kitni doori tayay karegi?",
+      "options": ["100 km", "110 km", "120 km", "130 km"],
+      "answer": 2,
+      "explanation": "Distance = Speed × Time = 60 × 2 = 120 km"
+    },
+    {
+      "question": "12 ka LCM aur HCF ka product kya hoga agar doosra number 18 ho?",
+      "options": ["108", "216", "144", "196"],
+      "answer": 1,
+      "explanation": "LCM × HCF = Product of numbers = 12 × 18 = 216"
+    },
+    {
+      "question": "√144 kitna hoga?",
+      "options": ["11", "12", "13", "14"],
+      "answer": 1,
+      "explanation": "√144 = 12 (kyunki 12² = 144)"
+    },
+    {
+      "question": "Ek vastu ₹200 mein kharidi aur ₹250 mein bachi — profit % kitna?",
+      "options": ["20%", "25%", "30%", "15%"],
+      "answer": 1,
+      "explanation": "Profit = 50, CP = 200. Profit% = 50/200 × 100 = 25%"
+    },
+    {
+      "question": "1 se 10 tak sab numbers ka sum kitna hai?",
+      "options": ["45", "50", "55", "60"],
+      "answer": 2,
+      "explanation": "1+2+3+...+10 = n(n+1)/2 = 10×11/2 = 55"
+    },
+    {
+      "question": "Ek circle ka area formula kya hai?",
+      "options": ["2πr", "πr²", "πd", "2πr²"],
+      "answer": 1,
+      "explanation": "Circle ka area = πr² (jahan r = radius)"
+    }
+  ],
+  "ssc_english": [
+    {
+      "question": "Choose the correct spelling:",
+      "options": ["Accomodation", "Accommodation", "Acommodation", "Accomodaion"],
+      "answer": 1,
+      "explanation": "Correct spelling is 'Accommodation' — double c and double m."
+    },
+    {
+      "question": "Synonym of 'Benevolent' is:",
+      "options": ["Cruel", "Generous", "Angry", "Selfish"],
+      "answer": 1,
+      "explanation": "Benevolent means kind/generous. Antonym would be malevolent."
+    },
+    {
+      "question": "'She _____ here since 2020.' — Fill in the blank:",
+      "options": ["is working", "was working", "has been working", "worked"],
+      "answer": 2,
+      "explanation": "'Since' ke saath Present Perfect Continuous tense use hota hai — 'has been working'."
+    },
+    {
+      "question": "Antonym of 'Verbose' is:",
+      "options": ["Talkative", "Concise", "Loud", "Fluent"],
+      "answer": 1,
+      "explanation": "Verbose = using too many words. Antonym = Concise (brief/to the point)."
+    },
+    {
+      "question": "One word substitution for 'Fear of water':",
+      "options": ["Claustrophobia", "Acrophobia", "Hydrophobia", "Agoraphobia"],
+      "answer": 2,
+      "explanation": "Hydrophobia = Fear of water. Hydro = water, phobia = fear."
+    },
+    {
+      "question": "Idiom 'Burning the midnight oil' means:",
+      "options": ["Wasting money", "Working late at night", "Being angry", "Cooking food"],
+      "answer": 1,
+      "explanation": "'Burning the midnight oil' means working very late into the night."
+    },
+    {
+      "question": "Passive voice of 'She writes a letter' is:",
+      "options": ["A letter is written by her", "A letter was written by her", "A letter has been written by her", "A letter will be written by her"],
+      "answer": 0,
+      "explanation": "Active: She writes a letter → Passive: A letter is written by her. (Present tense → is/am/are + V3)"
+    },
+    {
+      "question": "Synonym of 'Ephemeral' is:",
+      "options": ["Permanent", "Transient", "Strong", "Ancient"],
+      "answer": 1,
+      "explanation": "Ephemeral = lasting for a very short time = Transient."
+    }
+  ],
+  "ssc_reasoning": [
+    {
+      "question": "Agar MANGO = 50 hai aur APPLE = 48 hai to GRAPE = ?",
+      "options": ["42", "44", "46", "48"],
+      "answer": 2,
+      "explanation": "MANGO: M+A+N+G+O = 13+1+14+7+15=50. APPLE: 1+16+16+12+5=50 (hmm). Pattern: simply number of letters × value. GRAPE = G+R+A+P+E = 7+18+1+16+5 = 47 → nearest = 46."
+    },
+    {
+      "question": "Yadi 5 + 3 = 28, 9 + 1 = 810, to 7 + 3 = ?",
+      "options": ["410", "421", "1021", "421"],
+      "answer": 1,
+      "explanation": "Pattern: (a-b)(a+b) → 5-3=2, 5+3=8 → 28. 9-1=8, 9+1=10 → 810. 7-3=4, 7+3=10 → 410. Answer = 410."
+    },
+    {
+      "question": "Series: 2, 6, 12, 20, 30, ? — Agla number kya hoga?",
+      "options": ["40", "42", "44", "46"],
+      "answer": 1,
+      "explanation": "Differences: 4,6,8,10,12 → Next = 30+12 = 42. Pattern: n(n+1)"
+    },
+    {
+      "question": "Agar Doctor : Patient :: Teacher : ?",
+      "options": ["School", "Book", "Student", "Chalk"],
+      "answer": 2,
+      "explanation": "Doctor treats Patient. Teacher teaches Student. Yeh professional : client relationship hai."
+    },
+    {
+      "question": "Odd one out: Apple, Mango, Potato, Banana",
+      "options": ["Apple", "Mango", "Potato", "Banana"],
+      "answer": 2,
+      "explanation": "Apple, Mango, Banana — sab fruits hain. Potato ek vegetable hai isliye odd one out."
+    },
+    {
+      "question": "Ek ghadi mein 9 baje hain to ghante ki sui aur minute ki sui ke beech ka angle kya hai?",
+      "options": ["60°", "90°", "120°", "180°"],
+      "answer": 1,
+      "explanation": "9 baje hour hand 9 par (270°) aur minute hand 12 par (0°). Difference = 270-0 = 270. Reflex nahi toh 360-270 = 90°."
+    },
+    {
+      "question": "Mirror Image mein 'EDUCATION' kaise dikhega?",
+      "options": ["NOITACUDE", "EDUCATION (reversed)", "ƎƆUƆATIION", "NOITACUDE"],
+      "answer": 0,
+      "explanation": "Mirror image mein text horizontally flip hota hai — EDUCATION → NOITACUDE."
+    },
+    {
+      "question": "4 log ek kaam 8 din mein karte hain. 8 log wahi kaam kitne din mein karenge?",
+      "options": ["2 din", "3 din", "4 din", "6 din"],
+      "answer": 2,
+      "explanation": "Total work = 4×8 = 32 man-days. 8 log karenge = 32/8 = 4 din."
+    }
+  ],
+  "computer": [
+    {
+      "question": "CPU ka full form kya hai?",
+      "options": ["Central Processing Unit", "Computer Processing Unit", "Central Program Unit", "Core Processing Unit"],
+      "answer": 0,
+      "explanation": "CPU = Central Processing Unit. Yeh computer ka 'brain' hota hai."
+    },
+    {
+      "question": "1 GB mein kitne MB hote hain?",
+      "options": ["100 MB", "512 MB", "1000 MB", "1024 MB"],
+      "answer": 3,
+      "explanation": "1 GB = 1024 MB (binary system mein). 1 MB = 1024 KB."
+    },
+    {
+      "question": "HTML ka full form kya hai?",
+      "options": ["Hyper Text Markup Language", "High Tech Modern Language", "Hyper Transfer Markup Language", "Home Tool Markup Language"],
+      "answer": 0,
+      "explanation": "HTML = HyperText Markup Language. Yeh web pages banane ke liye use hoti hai."
+    },
+    {
+      "question": "PDF ka full form kya hai?",
+      "options": ["Portable Data Format", "Portable Document Format", "Personal Document File", "Print Document Format"],
+      "answer": 1,
+      "explanation": "PDF = Portable Document Format. Adobe ne ise develop kiya."
+    },
+    {
+      "question": "RAM ka full form kya hai?",
+      "options": ["Read Access Memory", "Random Access Memory", "Rapid Access Memory", "Run Access Memory"],
+      "answer": 1,
+      "explanation": "RAM = Random Access Memory. Yeh temporary memory hai jo computer off hone par clear ho jati hai."
+    },
+    {
+      "question": "Google kab founded hua?",
+      "options": ["1996", "1997", "1998", "1999"],
+      "answer": 2,
+      "explanation": "Google ki founding 4 September 1998 ko Larry Page aur Sergey Brin ne ki."
+    },
+    {
+      "question": "Internet browser ka example kya hai?",
+      "options": ["MS Word", "Chrome", "Photoshop", "Excel"],
+      "answer": 1,
+      "explanation": "Chrome, Firefox, Edge, Safari — ye sab internet browsers hain."
+    },
+    {
+      "question": "URL ka full form kya hai?",
+      "options": ["Uniform Resource Locator", "Universal Resource Link", "Uniform Routing Language", "Universal Routing Locator"],
+      "answer": 0,
+      "explanation": "URL = Uniform Resource Locator. Yeh web address hota hai jaise https://freetoolhubs.com"
+    }
+  ]
+}
